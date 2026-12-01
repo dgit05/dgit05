@@ -3,15 +3,13 @@
   <img src="banner.png" alt="Usnish Banerjee - developer banner" width="100%" />
 </div>
 
-
 <!-- Typing animation -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Debosmita+Chowdhury;I+build+things+for+ML+%F0%9F%9A%80;Cloud+%7C+AI%2FML+%7C+Backend" 
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Debosmita;I+build+things+for+ML+%F0%9F%9A%80;Cloud+%7C+AI%2FML+%7C+Deep+Learning"
     alt="Typing SVG" />
   </a>
 </div>
-
 
 <!-- Socials -->
 <p align="center">
