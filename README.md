@@ -127,7 +127,7 @@ I'm a BCA student and aspiring AI/ML Engineer from India, passionate about build
 | [**Project Three**](https://github.com/dgit05/your-repo) | One-line description of what it does | `Python` `PyTorch` |
 
 
-<p align="center"><i>✨ _Make sure to ⭐ your favorite repositories if you find them helpful!_ ✨</i></p>
+<p align="center"><i>✨ Make sure to ⭐ your favorite repositories if you find them helpful! ✨</i></p>
 
 
 
